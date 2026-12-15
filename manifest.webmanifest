@@ -1,0 +1,16 @@
+{
+  "name": "UDCORP FretFinder",
+  "short_name": "FretFinder",
+  "description": "Sinhala and English songs with chords over the words, a strobe tuner, fretboard and scale practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B0E1A",
+  "theme_color": "#0B0E1A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

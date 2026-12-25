@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.fretfinder.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.fretfinder.app'
+        minSdk 23
+        targetSdk 36
+        versionCode 41
+        versionName '3.3'
+    }
+
+    // Release builds for Google Play: Build ▸ Generate Signed App Bundle in Android Studio.
+    // Use a NEW upload key with a strong password there (not fretfinder.keystore, whose password is in this project).
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+// No external libraries: the app uses only the Android framework.
